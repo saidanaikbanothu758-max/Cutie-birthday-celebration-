@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+<meta name="theme-color" content="#FFF8E7" />
+<title>Happy Birthday, Cutie ❤️</title>
+<meta name="description" content="A premium birthday surprise made especially for Cutie." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%92%9B</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     BACKGROUND MUSIC — single audio element
+     File lives at: assets/audio/birthday.mp3
+============================================================ -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="assets/audio/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ============================================================
+     AMBIENT PARTICLES (gold sparkles, hearts, petals)
+============================================================ -->
+<div id="ambient" aria-hidden="true"></div>
+
+<!-- ============================================================
+     OPENING SCREEN
+============================================================ -->
+<div id="openingScreen">
+  <div id="openingParticles" aria-hidden="true"></div>
+  <div class="opening-inner">
+    <p class="opening-eyebrow">✨ A Little Surprise For ✨</p>
+    <p class="opening-title">Happy Birthday</p>
+    <p class="opening-name script">Cutie ❤️</p>
+    <p class="opening-date">06 • 09 • 2026</p>
+    <p class="opening-sub">Today is all about celebrating the beautiful soul who makes the world a little brighter.</p>
+    <button id="openSurpriseBtn" class="btn-glow">
+      <span>Open Your Surprise ✨</span>
+    </button>
+  </div>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+============================================================ -->
+<nav id="siteNav">
+  <div class="nav-inner">
+    <span class="nav-brand">Cutie <span class="heart-ico">❤</span></span>
+    <ul class="nav-links">
+      <li><button data-target="home">Home</button></li>
+      <li><button data-target="memories">Memories</button></li>
+      <li><button data-target="cake">Cake</button></li>
+      <li><button data-target="message">Message</button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+  <div id="mobileMenu">
+    <ul>
+      <li><button data-target="home">Home</button></li>
+      <li><button data-target="memories">Memories</button></li>
+      <li><button data-target="cake">Cake</button></li>
+      <li><button data-target="message">Message</button></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============================================================
+     MAIN SITE
+============================================================ -->
+<main id="mainSite">
+
+  <!-- HERO / HOME -->
+  <section id="home" class="hero">
+    <span class="pill glass reveal in">✨ FOR YOU, CUTIE ❤</span>
+    <h1 class="hero-title reveal in">Happy Birthday</h1>
+    <p class="hero-script reveal in">Cutie ❤️</p>
+    <p class="hero-date reveal in">06 • 09 • 2026</p>
+    <p class="hero-tagline reveal in">Today is all about celebrating the beautiful soul<br>who makes the world a little brighter.</p>
+    <button class="scroll-cue" data-target="memories" aria-label="Scroll down"><span></span></button>
+  </section>
+
+  <!-- MEMORIES / GALLERY -->
+  <section id="memories" class="section">
+    <div class="section-head reveal">
+      <span class="eyebrow">A few favorites</span>
+      <h2 class="section-title">Beautiful Memories</h2>
+    </div>
+
+    <div class="memory-stream">
+      <article class="memory-item reveal-left">
+        <div class="memory-photo"><img src="assets/images/photo1.jpg" alt="A cherished moment" loading="lazy" /></div>
+        <p class="memory-quote">Among all the beautiful things in this world, you are my favorite. ❤️</p>
+      </article>
+
+      <article class="memory-item reveal-right">
+        <div class="memory-photo"><img src="assets/images/photo2.jpg" alt="A cherished moment" loading="lazy" /></div>
+        <p class="memory-quote">Some people make ordinary moments feel magical.</p>
+      </article>
+
+      <article class="memory-item reveal-left">
+        <div class="memory-photo"><img src="assets/images/photo3.jpg" alt="A cherished moment" loading="lazy" /></div>
+        <p class="memory-quote">Every picture holds a memory, but you make every memory special.</p>
+      </article>
+
+      <article class="memory-item reveal-right">
+        <div class="memory-photo"><img src="assets/images/photo4.jpg" alt="A cherished moment" loading="lazy" /></div>
+        <p class="memory-quote">Keep smiling, Cutie. The world looks better when you do. 🌸</p>
+      </article>
+
+      <article class="memory-item reveal-left">
+        <div class="memory-photo"><img src="assets/images/photo5.jpg" alt="A cherished moment" loading="lazy" /></div>
+        <p class="memory-quote">Here's to another year of beautiful memories.</p>
+      </article>
+
+      <article class="memory-item reveal-right">
+        <div class="memory-photo"><img src="assets/images/photo6.jpg" alt="A cherished moment" loading="lazy" /></div>
+        <p class="memory-quote">Your smile has a way of making everything feel a little brighter.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CAKE -->
+  <section id="cake" class="section alt">
+    <div class="section-head reveal">
+      <span class="eyebrow">Make a wish</span>
+      <h2 class="section-title">Your Birthday Cake 🎂</h2>
+    </div>
+
+    <div class="cake-stage">
+      <div class="cake-glow"></div>
+      <div class="cake" id="theCake">
+        <div class="candles" id="candles">
+          <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+          <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+          <div class="candle"><div class="flame"></div><div class="smoke"></div></div>
+        </div>
+
+        <!-- TOP TIER -->
+        <div class="tier tier-top" id="tierTop">
+          <span class="sprinkle" style="left:20%;top:30%;"></span>
+          <span class="sprinkle" style="left:60%;top:45%;"></span>
+          <span class="flower">✿</span>
+        </div>
+        <!-- MIDDLE TIER -->
+        <div class="tier tier-mid" id="tierMid">
+          <span class="sprinkle" style="left:15%;top:35%;"></span>
+          <span class="sprinkle" style="left:70%;top:25%;"></span>
+          <span class="sprinkle" style="left:45%;top:55%;"></span>
+          <span class="flower" style="left:12%;">✿</span>
+          <span class="flower" style="right:12%;left:auto;">✿</span>
+        </div>
+        <!-- BOTTOM TIER -->
+        <div class="tier tier-bottom" id="tierBottom">
+          <span class="sprinkle" style="left:10%;top:30%;"></span>
+          <span class="sprinkle" style="left:35%;top:50%;"></span>
+          <span class="sprinkle" style="left:65%;top:35%;"></span>
+          <span class="sprinkle" style="left:85%;top:55%;"></span>
+          <span class="flower" style="left:10%;">✿</span>
+          <span class="flower" style="left:50%;transform:translateX(-50%);">✿</span>
+          <span class="flower" style="right:10%;left:auto;">✿</span>
+        </div>
+        <div class="plate" id="plate"></div>
+      </div>
+    </div>
+
+    <p class="wish-caption reveal">Make a Wish ✨</p>
+    <p id="wishMsg"></p>
+    <div style="text-align:center;">
+      <button class="btn-glow" id="wishBtn"><span>Make a Wish ✨</span></button>
+    </div>
+  </section>
+
+  <!-- FINAL MESSAGE -->
+  <section id="message" class="section finale">
+    <div id="finaleParticles" aria-hidden="true"></div>
+    <div class="finale-inner reveal">
+      <span class="eyebrow">One More Thing...</span>
+      <div class="finale-heart">❤</div>
+      <p class="finale-sub">On your special day, I just want you to know how wonderfully special you are.<br><br>May this year bring you endless smiles, beautiful memories, unexpected happiness and everything your heart wishes for.</p>
+      <p class="finale-sign script">Happy Birthday, Cutie. ❤️✨</p>
+      <p class="finale-date">06 • 09 • 2026</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer>
+  <p>Made with <span class="heartbeat">❤</span> especially for <span class="foot-name script">Cutie</span></p>
+</footer>
+
+<!-- ============================================================
+     FLOATING MUSIC BUTTON
+============================================================ -->
+<button id="musicBtn" type="button">
+  <span class="eq" aria-hidden="true"><span></span><span></span><span></span></span>
+  <span class="music-icon">🎵</span>
+  <span class="music-label" id="musicLabel">Play Music</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
